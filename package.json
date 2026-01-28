@@ -1,0 +1,11 @@
+{
+  "name": "skylily-backup",
+  "version": "1.0.0",
+  "description": "Automated backup CLI",
+  "type": "module",
+  "bin": { "sky-backup": "dist/index.js" },
+  "scripts": { "build": "tsc" },
+  "keywords": ["backup", "archive", "skylily"],
+  "license": "MIT",
+  "devDependencies": { "typescript": "^5.3.0", "@types/node": "^20.0.0" }
+}
